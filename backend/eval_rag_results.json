@@ -1,0 +1,56 @@
+[
+  {
+    "id": "Q1",
+    "question": "What are the six functions of the NIST CSF 2.0 incident response life cycle model?",
+    "expected_source": "NIST.SP.800-61r3.pdf",
+    "actual_sources": [
+      "nist_800_61r3.pdf"
+    ],
+    "source_hit": false,
+    "answer": "Based on the provided documents, the incident response life cycle model based on CSF 2.0 Functions encompasses the following functions:\n\n* **Govern** [nist_800_61r3.pdf]\n* **Identify** [nist_800_61r3.pdf]\n* **Protect** [nist_800_61r3.pdf]\n* **Detect** [nist_800_61r3.pdf]\n* **Respond** [nist_800_61r3.pdf]\n* **Recover** [nist_800_61r3.pdf]\n\n*(Note: The provided context explains that preparation activities\u2014Govern, Identify, and Protect\u2014are broader cybersecurity risk management activities supporting incident response rather than incident response itself, while Detect, Respond, and Recover, along with the Improvement Category within Identify for continuous improvement, make up the incident response model) [nist_800_61r3.pdf].*"
+  },
+  {
+    "id": "Q2",
+    "question": "What immediate steps should an organization take to remediate a confirmed phishing attack involving malware?",
+    "expected_source": "cisa_phishing_guidance.pdf",
+    "actual_sources": [
+      "cisa_phishing_guidance.pdf"
+    ],
+    "source_hit": true,
+    "answer": "Based on the provided context, to remediate a confirmed phishing attack involving malware, an organization should take the following steps:\n\n1. **Re-provision** suspected or confirmed compromised user accounts to prevent malicious actors from maintaining continued access to the environment [cisa_phishing_guidance.pdf].\n2. **Audit account access** following the confirmed incident to ensure malicious actors no longer have access to the initially impacted account [cisa_phishing_guidance.pdf].\n3. **Isolate the affected workstation** after detecting the phishing attack to stop the executed malware from spreading further into the organization's network [cisa_phishing_guidance.pdf].\n4. **Analyze the malware** by having a team that specializes in malware analysis examine it after the workstation is isolated (this may require outsourcing to expert third-party consultants) [cisa_phishing_guidance.pdf].\n5. **Eradicate the malware** from the network so that other workstations can no longer be negatively impacted [cisa_phishing_guidance.pdf].\n6. **Restore systems to normal operations** and confirm they are functioning properly, which includes confirming remediation success, rebuilding systems, reconnecting networks, and correcting misconfigurations [cisa_phishing_guidance.pdf]."
+  },
+  {
+    "id": "Q3",
+    "question": "Why are SMS-based and push-notification MFA without number matching considered weak against phishing?",
+    "expected_source": "cisa_phishing_guidance.pdf",
+    "actual_sources": [
+      "bnm_rmit_2026.pdf",
+      "cisa_phishing_guidance.pdf"
+    ],
+    "source_hit": true,
+    "answer": "Based on the provided documents, SMS-based and push-notification MFA without number matching are considered weak against phishing for the following reasons:\n\n* **SMS or Voice MFA:** \n  * Malicious actors can convince cellular carrier representatives to transfer control of a user\u2019s phone number so they can receive the SMS or call-based MFA codes [cisa_phishing_guidance.pdf].\n  * Malicious actors can deceive users by sending an email with a link to a malicious website that mimics a legitimate company portal. The user then submits their username, password, and the 6-digit MFA code, which the actors capture and use to authenticate as the user on the legitimate login portal [cisa_phishing_guidance.pdf].\n\n* **Push-notification MFA without number matching:** \n  * Malicious actors can send a multitude of approve or deny \"push requests\" (known as MFA fatigue) until the user either accepts the request, often by accident or in frustration, allowing the actors to authenticate with the compromised credentials [cisa_phishing_guidance.pdf]."
+  },
+  {
+    "id": "Q4",
+    "question": "What controls does BNM RMiT require regarding clickable hyperlinks in SMS messages and customer kill switches?",
+    "expected_source": "bnm_rmit_2026.pdf",
+    "actual_sources": [
+      "bnm_rmit_2026.pdf",
+      "cisa_phishing_guidance.pdf",
+      "nist_800_61r3.pdf"
+    ],
+    "source_hit": true,
+    "answer": "Based on the provided context documents, there is no mention of requirements regarding clickable hyperlinks in SMS messages or customer kill switches. The context does not contain the answer to this question."
+  },
+  {
+    "id": "Q5",
+    "question": "What is the maximum unplanned downtime allowed for critical systems under BNM RMiT?",
+    "expected_source": "bnm_rmit_2026.pdf",
+    "actual_sources": [
+      "bnm_rmit_2026.pdf",
+      "nist_800_61r3.pdf"
+    ],
+    "source_hit": true,
+    "answer": "According to BNM RMiT, critical systems must be designed for high availability with a cumulative unplanned downtime affecting the interface with customers or counterparties of not more than **4 hours on a rolling 12 months basis**, and a maximum tolerable downtime of **120 minutes per incident** [bnm_rmit_2026.pdf]."
+  }
+]

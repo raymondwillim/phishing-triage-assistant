@@ -1,0 +1,8 @@
+# Environment & secrets
+.env
+
+# Python virtual environments & cache
+.venv/
+__pycache__/
+*.pyc
+Dataset.csv
